@@ -26,7 +26,24 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Integer: %d, size = %zu bytes\n", 10, sizeof(10));
+    printf("Float: %f, size = %zu bytes\n", 3.14f, sizeof(3.14f));
+    printf("Char: %c, size = %zu bytes\n", 'A', sizeof('A'));
+    printf("String: %s, size = %zu bytes\n", "Hello C", sizeof("Hello C"));
+    return 0;
+}
+```
 # Output:
+```text
+Integer: 10, size = 4 bytes
+Float: 3.140000, size = 4 bytes
+Char: A, size = 4 bytes
+String: Hello C, size = 8 bytes
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +74,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+    printf("PI = %.5f\n", PI);
+    printf("DAYS = %d\n", DAYS);
+    return 0;
+}
+```
 # Output:
+```text
+PI = 3.14159
+DAYS = 7
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +114,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int count = 35;
+    float price = 14.5f;
+    double total = 123.456789;
+    char sym = 'H';
+
+    printf("Count = %d\n", count);
+    printf("Price = %.2f\n", price);
+    printf("Total = %.6lf\n", total);
+    printf("Symbol = %c\n", sym);
+    return 0;
+}
+```
 # Output:
+```text
+Count = 35
+Price = 14.50
+Total = 123.456789
+Symbol = H
+```
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +176,48 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Sum = %d\n", a + b);
+    printf("Difference = %d\n", a - b);
+    printf("Product = %d\n", a * b);
+    printf("Quotient = %d\n", a / b);
+    printf("Remainder = %d\n", a % b);
+
+    printf("Bitwise AND = %d\n", a & b);
+    printf("Bitwise OR = %d\n", a | b);
+    printf("Bitwise XOR = %d\n", a ^ b);
+    printf("Left shift = %d\n", a << b);
+    printf("Right shift = %d\n", a >> b);
+    printf("Bitwise NOT of a = %d\n", ~a);
+    printf("Bitwise NOT of b = %d\n", ~b);
+
+    return 0;
+}
+```
 # Output:
+```text
+Enter two integers: 14 3
+Sum = 17
+Difference = 11
+Product = 42
+Quotient = 4
+Remainder = 2
+Bitwise AND = 2
+Bitwise OR = 15
+Bitwise XOR = 13
+Left shift = 112
+Right shift = 1
+Bitwise NOT of a = -15
+Bitwise NOT of b = -4
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +262,39 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+            ? printf("Vowel\n") : printf("Consonant\n"))
+    : printf("Special Symbol\n");
+
+    return 0;
+}
+```
 # Output:
+```text
+Enter a character: i
+Vowel
+
+Enter a character: r
+Consonant
+
+Enter a character: 6
+Digit
+
+Enter a character: &
+Special Symbol
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
